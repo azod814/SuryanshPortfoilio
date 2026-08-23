@@ -105,8 +105,10 @@ export default function Home() {
                 </p>
               </div>
 
-              {/* Stats */}
-              <div className="mt-8 grid gap-4 sm:grid-cols-2">
+              {/* ================= STATS ================= */}
+              <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
+                
+                {/* Creative Experience */}
                 <motion.div
                   whileHover={{
                     y: -5,
@@ -131,6 +133,7 @@ export default function Home() {
                   </p>
                 </motion.div>
 
+                {/* BCA COMPLETE */}
                 <motion.div
                   whileHover={{
                     y: -5,
@@ -144,12 +147,37 @@ export default function Home() {
                 >
                   <div className="pointer-events-none absolute -right-8 -top-8 h-20 w-20 rounded-full bg-blue-400/10 blur-2xl transition-all duration-300 group-hover:bg-blue-400/20" />
 
-                  <p className="relative text-4xl font-black tracking-tight text-blue-400">
+                  <p className="relative text-3xl font-black tracking-tight text-blue-400">
                     BCA
                   </p>
 
                   <p className="relative mt-2 text-sm leading-6 text-zinc-500">
-                    Final Year
+                    Completed
+                    <br />
+                    Graduate
+                  </p>
+                </motion.div>
+
+                {/* MCA 1ST YEAR */}
+                <motion.div
+                  whileHover={{
+                    y: -5,
+                    scale: 1.02,
+                  }}
+                  transition={{
+                    duration: 0.2,
+                    ease: "easeOut",
+                  }}
+                  className="group relative overflow-hidden rounded-2xl border border-purple-400/15 bg-purple-400/[0.04] p-5 transition-colors hover:border-purple-400/40"
+                >
+                  <div className="pointer-events-none absolute -right-8 -top-8 h-20 w-20 rounded-full bg-purple-400/10 blur-2xl transition-all duration-300 group-hover:bg-purple-400/20" />
+
+                  <p className="relative text-3xl font-black tracking-tight text-purple-400">
+                    MCA
+                  </p>
+
+                  <p className="relative mt-2 text-sm leading-6 text-zinc-500">
+                    1st Year
                     <br />
                     Student
                   </p>
